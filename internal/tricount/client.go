@@ -15,7 +15,7 @@ import (
 
 const (
 	DefaultBaseURL = "https://api.tricount.bunq.com"
-	userAgent      = "com.bunq.tricount.android:RELEASE:7.0.7:3174:ANDROID:13:C"
+	userAgent      = "com.bunq.tricount.android:RELEASE:14.10.1:4160:ANDROID:13:C"
 	requestID      = "049bfcdf-6ae4-4cee-af7b-45da31ea85d0"
 	maxBody        = 8 << 20
 )

@@ -90,6 +90,19 @@ go test ./...
 go build -o tricount ./cmd/tricount
 ```
 
+## Troubleshooting device registration
+
+If session registration says `Please update your app`, upgrade to the latest
+CLI release. If it instead says `The provided UUID is already in use`, keep your
+existing credentials and try a separate, unused credentials path:
+
+```sh
+tricount --credentials "$HOME/.config/tricount/new-device.json" group get --token '<share token>'
+```
+
+This reads the group without joining it. A new device's `group list` will not
+include groups followed by the old device.
+
 ## Release
 
 Tag the commit, push it, then publish from this directory. [GoReleaser](https://goreleaser.com/install/) builds `tricount` for Linux, macOS, and Windows and creates the GitHub release. Piped stdin becomes the release notes.
